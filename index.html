@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MealPlannerAI — Budget Meals, Powered by AI</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #1d1d1f;
+            background: #000;
+            text-align: center;
+        }
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            background: linear-gradient(180deg, #000 0%, #0a2e14 100%);
+        }
+        .icon {
+            width: 120px;
+            height: 120px;
+            border-radius: 28px;
+            background: linear-gradient(135deg, #34c759, #30d158);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 56px;
+            margin-bottom: 24px;
+            box-shadow: 0 8px 32px rgba(52, 199, 89, 0.3);
+        }
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #f5f5f7;
+            margin-bottom: 12px;
+        }
+        .subtitle {
+            font-size: 1.25rem;
+            color: #a1a1a6;
+            margin-bottom: 32px;
+            max-width: 500px;
+        }
+        .cta {
+            display: inline-block;
+            background: #34c759;
+            color: #fff;
+            padding: 16px 40px;
+            border-radius: 14px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            margin-bottom: 16px;
+            transition: transform 0.2s;
+        }
+        .cta:hover { transform: scale(1.03); }
+        .price { color: #6e6e73; font-size: 0.9rem; margin-bottom: 40px; }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+            max-width: 700px;
+            margin-top: 48px;
+        }
+        .feature {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 24px 16px;
+        }
+        .feature-icon { font-size: 2rem; margin-bottom: 8px; }
+        .feature h3 { color: #f5f5f7; font-size: 1rem; margin-bottom: 4px; }
+        .feature p { color: #86868b; font-size: 0.85rem; }
+        .links {
+            margin-top: 48px;
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+        }
+        .links a { color: #86868b; font-size: 0.85rem; text-decoration: none; }
+        .links a:hover { color: #34c759; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="icon">🍽️</div>
+        <h1>MealPlannerAI</h1>
+        <p class="subtitle">AI-powered weekly meal plans that fit your budget. Recipes, grocery lists, and nutrition tracking — all personalized for you.</p>
+        <a href="#" class="cta">Download on the App Store</a>
+        <p class="price">Free to try &bull; Premium from $0.77/week</p>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🧠</div>
+                <h3>AI-Powered Plans</h3>
+                <p>7-day meal plans generated for your diet, budget, and goals</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">💰</div>
+                <h3>Budget Tracking</h3>
+                <p>See exactly how much each meal costs and stay under budget</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🛒</div>
+                <h3>Smart Grocery Lists</h3>
+                <p>Auto-generated lists organized by aisle with cost per item</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">👩‍🍳</div>
+                <h3>Cook Mode</h3>
+                <p>Step-by-step instructions with screen-awake for hands-free cooking</p>
+            </div>
+        </div>
+
+        <div class="links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="mailto:support@mealplannerai.app">Contact</a>
+        </div>
+    </div>
+</body>
+</html>
